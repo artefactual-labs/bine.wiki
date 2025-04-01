@@ -4,6 +4,7 @@ Welcome to the bine wiki!
 - [ ] Test renovate
 - [ ] Integrity checks
 - [ ] List outdated deps
+- [ ] Document variable expansion
 - [ ] Support MacOS
 - [ ] Support Go tools without precompiled binaries, e.g. [goa](https://github.com/goadesign/goa).
 - [ ] Tests
