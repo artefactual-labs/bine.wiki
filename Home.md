@@ -4,5 +4,6 @@ Welcome to the bine wiki!
 - [ ] Test renovate
 - [ ] Integrity checks
 - [ ] Support MacOS
+- [ ] Support Go tools without precompiled binaries, e.g. [goa](https://github.com/goadesign/goa).
 - [ ] Tests
 - [ ] Try in the wild (CCP, Enduro, ...)
