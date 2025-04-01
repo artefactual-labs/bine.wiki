@@ -5,3 +5,4 @@ Welcome to the bine wiki!
 - [ ] Integrity checks
 - [ ] Support MacOS
 - [ ] Tests
+- [ ] Try in the wild (CCP, Enduro, ...)
