@@ -10,7 +10,6 @@ Welcome to the bine wiki!
 - [x] Support other hosts, e.g. releases ariga
 - [ ] Refactor main to be testable
 - [ ] Build subcommands with ffcli
-- [ ] Add `bine download` and `bine download [NAME]`
 - [ ] Integrity checks
 - [ ] Logging library
 - [ ] Try in the wild (CCP, Enduro, ...)
