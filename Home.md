@@ -19,4 +19,5 @@ Welcome to the bine wiki!
 - [ ] Add `bine list` to list them all
 - [ ] Add `bine install` to install them all
 - [ ] Add `bine outdated` to list outdated bins
+- [ ] Add `bine config --from=make` to generate config  
 - [ ] Support MacOS (signatures, tests, etc)
