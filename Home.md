@@ -7,6 +7,7 @@ Welcome to the bine wiki!
 - [x] Publish binaries with GoReleaser
 - [x] Support Go tools without precompiled binaries
 - [x] Document variable expansion
+- [ ] Support other hosts, e.g. releases ariga
 - [ ] Build subcommands with ffcli
 - [ ] Integrity checks
 - [ ] Tests
