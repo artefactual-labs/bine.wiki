@@ -5,7 +5,7 @@ Welcome to the bine wiki!
 ### MUST
 
 - [x] Publish binaries with GoReleaser
-- [x] Support Go tools without precompiled binaries, e.g. [goa](https://github.com/goadesign/goa).
+- [x] Support Go tools without precompiled binaries
 - [x] Document variable expansion
 - [ ] Build subcommands with ffcli
 - [ ] Integrity checks
