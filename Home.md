@@ -9,6 +9,7 @@ Welcome to the bine wiki!
 - [x] Document variable expansion
 - [ ] Support other hosts, e.g. releases ariga
 - [ ] Build subcommands with ffcli
+- [ ] Add `bine download` and `bine download [NAME]`
 - [ ] Integrity checks
 - [ ] Tests
 - [ ] Logging library
