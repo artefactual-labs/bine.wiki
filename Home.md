@@ -1,6 +1,6 @@
 Welcome to the bine wiki!
 
-- [ ] Publish binaries with GoReleaser
+- [x] Publish binaries with GoReleaser
 - [ ] Test renovate
 - [ ] Integrity checks
 - [ ] List outdated deps
