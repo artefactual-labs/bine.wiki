@@ -19,5 +19,6 @@ Welcome to the bine wiki!
 - [ ] Add `bine list` to list them all
 - [ ] Add `bine install` to install them all
 - [ ] Add `bine outdated` to list outdated bins
-- [ ] Add `bine config --from=make` to generate config  
+- [ ] Add `bine config --from=make` to generate config 
+- [ ] Add `bine env` to import vars (see [link](https://stackoverflow.com/questions/44628206/how-to-load-and-export-variables-from-an-env-file-in-makefile))
 - [ ] Support MacOS (signatures, tests, etc)
