@@ -8,10 +8,10 @@ Welcome to the bine wiki!
 - [x] Support Go tools without precompiled binaries
 - [x] Document variable expansion
 - [x] Support other hosts, e.g. releases ariga
+- [x] Refactor main to be testable
+- [x] Build subcommands with ffcli
 - [ ] Check binary version
 - [ ] Check binary integrity
-- [ ] Refactor main to be testable
-- [ ] Build subcommands with ffcli
 - [ ] Integrity checks
 - [ ] Logging library
 - [ ] Try in the wild (CCP, Enduro, ...)
