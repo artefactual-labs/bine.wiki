@@ -25,6 +25,7 @@ Welcome to the bine wiki!
 - [ ] Add `bine install` to install them all
 - [ ] Add `bine outdated` to list outdated bins
 - [ ] Add `bine config --from=make` to generate config 
-- [ ] Add `bine env` to import vars (see [link](https://stackoverflow.com/questions/44628206/how-to-load-and-export-variables-from-an-env-file-in-makefile))
+- [ ] Add `bine export -envs` to generate a document with env vars (see [link](https://stackoverflow.com/questions/44628206/how-to-load-and-export-variables-from-an-env-file-in-makefile))
+- [ ] Add `bine export -make` to generate a `tools.mk` document listing tools and targets for Makefile users
 - [ ] Optionally update go.mod if requested, e.g. you want to use the same version in .bine.json and go.mod for toos like ariga.io/atlas.
 - [ ] Support MacOS (signatures, tests, etc)
