@@ -18,6 +18,9 @@ Welcome to the bine wiki!
 
 ### SHOULD
 
+- [ ] Add `-force` flag to force download
+- [ ] Add `-progress` flag to show download progress bar
+- [ ] Add `-debug` flag to print additional information to stderr
 - [ ] Add `bine list` to list them all
 - [ ] Add `bine install` to install them all
 - [ ] Add `bine outdated` to list outdated bins
