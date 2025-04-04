@@ -13,6 +13,7 @@ Welcome to the bine wiki!
 - [ ] Check binary version
 - [ ] Check binary integrity
 - [ ] Integrity checks
+- [ ] Add test workflow and protect branch
 - [ ] Logging library
 - [ ] Try in the wild (CCP, Enduro, ...)
 
