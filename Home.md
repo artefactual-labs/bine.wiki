@@ -14,6 +14,7 @@ Welcome to the bine wiki!
 - [ ] Check binary integrity
 - [ ] Integrity checks
 - [ ] Add test workflow and protect branch
+- [ ] Add acceptance tests and auto-merge
 - [ ] Logging library
 - [ ] Try in the wild (CCP, Enduro, ...)
 
