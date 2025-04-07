@@ -10,7 +10,6 @@ Welcome to the bine wiki!
 - [x] Support other hosts, e.g. releases ariga
 - [x] Refactor main to be testable
 - [x] Build subcommands with ffcli
-- [x] Check binary version
 - [x] Check binary integrity
 - [x] Try in the wild (CCP, Enduro, ...)
 - [ ] Add test workflow and protect branch
@@ -19,6 +18,7 @@ Welcome to the bine wiki!
 
 ### SHOULD
 
+- [ ] Include checksum in the version stamp
 - [ ] Add `-force` flag to force download
 - [ ] Add `-progress` flag to show download progress bar
 - [ ] Add `-debug` flag to print additional information to stderr
