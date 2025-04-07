@@ -12,6 +12,7 @@ Welcome to the bine wiki!
 - [x] Build subcommands with ffcli
 - [x] Check binary integrity
 - [x] Try in the wild (CCP, Enduro, ...)
+- [ ] Add root `--cache-dir` option to isolate env from tests
 - [ ] Add test workflow and protect branch
 - [ ] Add acceptance tests and auto-merge
 - [ ] Logging library
