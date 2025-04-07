@@ -10,13 +10,12 @@ Welcome to the bine wiki!
 - [x] Support other hosts, e.g. releases ariga
 - [x] Refactor main to be testable
 - [x] Build subcommands with ffcli
-- [ ] Check binary version
-- [ ] Check binary integrity
-- [ ] Integrity checks
+- [x] Check binary version
+- [x] Check binary integrity
+- [x] Try in the wild (CCP, Enduro, ...)
 - [ ] Add test workflow and protect branch
 - [ ] Add acceptance tests and auto-merge
 - [ ] Logging library
-- [ ] Try in the wild (CCP, Enduro, ...)
 
 ### SHOULD
 
