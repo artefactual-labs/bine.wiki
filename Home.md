@@ -27,6 +27,7 @@ Ranked by priority, highest first:
 - [ ] Add facility to list (all, outdated, installed...)
 - [ ] Add `-force` flag to force download
 - [ ] Add `-progress` flag to show download progress bar
+- [ ] Add `bine self update` (see github.com/creativeprojects/go-selfupdate)
 - [ ] Add support for MacOS and Windows
 - [ ] Add integration with task runners
 - [ ] Keep go.mod in sync
