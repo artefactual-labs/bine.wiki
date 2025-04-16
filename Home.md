@@ -14,6 +14,8 @@ Welcome to the bine wiki!
 - [x] Try in the wild (CCP, Enduro, ...)
 - [x] Add `bine sync` to install them all
 - [x] Add root `--cache-dir` option to isolate env from tests
+- [ ] Add `bine list --installed`
+- [ ] Add `bine list --outdated`
 - [ ] Add test workflow and protect branch
 - [ ] Add acceptance tests and auto-merge
 - [ ] Honour `--verbose` (with slog?)
@@ -24,7 +26,6 @@ Ranked by priority, highest first:
 
 - [ ] Include checksum in the version stamp
 - [ ] Add alternative to `activate` script to update PATH
-- [ ] Add facility to list (all, outdated, installed...)
 - [ ] Add `-force` flag to force download
 - [ ] Add `-progress` flag to show download progress bar
 - [ ] Add `bine self update` (see github.com/creativeprojects/go-selfupdate)
@@ -33,6 +34,16 @@ Ranked by priority, highest first:
 - [ ] Keep go.mod in sync
 
 ## Feature analysis
+
+### Add `bine list`
+
+Often you want to look up what's in the config file and discover outdated dependencies or see if something has not installed yet.
+
+What we could try:
+
+- `bine list` lists entries in the config file
+- `bine list --installed` lists entries already installed
+- `bin list --outdated` lists outdated entries
 
 ### Integration with task runners
 
