@@ -14,8 +14,8 @@ Welcome to the bine wiki!
 - [x] Try in the wild (CCP, Enduro, ...)
 - [x] Add `bine sync` to install them all
 - [x] Add root `--cache-dir` option to isolate env from tests
-- [ ] Add `bine list --installed`
-- [ ] Add `bine list --outdated`
+- [x] Add `bine list --installed`
+- [x] Add `bine list --outdated`
 - [ ] Add test workflow and protect branch
 - [ ] Add acceptance tests and auto-merge
 - [ ] Honour `--verbose` (with slog?)
