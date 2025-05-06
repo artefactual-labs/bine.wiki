@@ -16,6 +16,8 @@ Welcome to the bine wiki!
 - [x] Add root `--cache-dir` option to isolate env from tests
 - [x] Add `bine list --installed`
 - [x] Add `bine list --outdated`
+- [x] Add integration tests with testscript
+- [ ] Figure out what to do with `latest`
 - [ ] Add test workflow and protect branch
 - [ ] Add acceptance tests and auto-merge
 - [ ] Honour `--verbose` (with slog?)
