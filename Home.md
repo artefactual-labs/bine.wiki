@@ -17,7 +17,7 @@ Welcome to the bine wiki!
 - [x] Add `bine list --installed`
 - [x] Add `bine list --outdated`
 - [x] Add integration tests with testscript
-- [ ] Add test workflow and protect branch
+- [x] Add test workflow and protect branch
 - [ ] Figure out what to do with `latest`
 - [ ] Honour `--verbose` (with slog?)
 
