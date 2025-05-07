@@ -25,6 +25,7 @@ Welcome to the bine wiki!
 
 Ranked by priority, highest first:
 
+- [ ] Add `bine upgrade` to upgrade outdated binaries
 - [ ] Include checksum in the version stamp
 - [ ] Add alternative to `activate` script to update PATH
 - [ ] Add `-force` flag to force download
@@ -36,9 +37,13 @@ Ranked by priority, highest first:
 
 ## Feature analysis
 
+### Add `bine upgrade` to upgrade outdated binaries
+
+As a developer, I want a single `bine upgrade` command that picks up the outdated dependencies (discoverable via `bine list --outdated`), fetches their latest versions (and regenerates any declared checksums), and updates my configuration file in one step by default - with an optional --dry-run flag to preview the exact version and checksum changes - so that I can simplify dependency maintenance and reduce manual editing of the config file.
+
 ### Integration with task runners
 
-bine is often invoked from task runners like just, make or dagger. In enduros-sdps, we have some make glue in [`tools.mk`](https://github.com/artefactual-sdps/enduro/blob/main/hack/make/tools.mk). In just, I think that we lack some features like lazy loading, but it should be investigated further like leveraging [dotenv files](https://github.com/casey/just?tab=readme-ov-file#dotenv-settings. The goal is that the developer can invoke tools listed in bine without much effort or a lot of glue code.
+bine is often invoked from task runners like just, make or dagger. In enduros-sdps, we have some make glue in [`tools.mk`](https://github.com/artefactual-sdps/enduro/blob/main/hack/make/tools.mk). In just, I think that we lack some features like lazy loading, but it should be investigated further like leveraging [dotenv files](https://github.com/casey/just?tab=readme-ov-file#dotenv-settings). The goal is that the developer can invoke tools listed in bine without much effort or a lot of glue code.
 
 ### Update go.mod
 
