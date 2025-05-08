@@ -18,7 +18,7 @@ Welcome to the bine wiki!
 - [x] Add `bine list --outdated`
 - [x] Add integration tests with testscript
 - [x] Add test workflow and protect branch
-- [ ] Figure out what to do with `latest`
+- [x] Disallow "latest" version
 - [ ] Honour `--verbose` (with slog?)
 
 ### SHOULD
@@ -40,6 +40,8 @@ Ranked by priority, highest first:
 ### Add `bine upgrade` to upgrade outdated binaries
 
 As a developer, I want a single `bine upgrade` command that picks up the outdated dependencies (discoverable via `bine list --outdated`), fetches their latest versions (and regenerates any declared checksums), and updates my configuration file in one step by default - with an optional --dry-run flag to preview the exact version and checksum changes - so that I can simplify dependency maintenance and reduce manual editing of the config file.
+
+Question: should we also support something like `bine get -latest
 
 ### Integration with task runners
 
