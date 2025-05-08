@@ -24,7 +24,7 @@ Welcome to the bine wiki!
 
 Ranked by priority, highest first:
 
-- [ ] Honour `--verbose` (with slog?)
+- [x] Add `--verbosity=N` with logger
 - [ ] Add `bine upgrade` to upgrade outdated binaries
 - [ ] Include checksum in the version stamp
 - [ ] Add alternative to `activate` script to update PATH
