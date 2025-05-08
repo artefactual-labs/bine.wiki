@@ -19,12 +19,12 @@ Welcome to the bine wiki!
 - [x] Add integration tests with testscript
 - [x] Add test workflow and protect branch
 - [x] Disallow "latest" version
-- [ ] Honour `--verbose` (with slog?)
 
 ### SHOULD
 
 Ranked by priority, highest first:
 
+- [ ] Honour `--verbose` (with slog?)
 - [ ] Add `bine upgrade` to upgrade outdated binaries
 - [ ] Include checksum in the version stamp
 - [ ] Add alternative to `activate` script to update PATH
