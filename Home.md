@@ -25,7 +25,7 @@ Welcome to the bine wiki!
 Ranked by priority, highest first:
 
 - [x] Add `--verbosity=N` with logger
-- [ ] Add `bine upgrade` to upgrade outdated binaries
+- [x] Add `bine upgrade` to upgrade outdated binaries
 - [ ] Add `bine env --shell=X` to update PATH
 - [ ] Include checksum in the version stamp
 - [ ] Add `-force` flag to force download
