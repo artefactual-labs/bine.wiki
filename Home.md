@@ -27,6 +27,7 @@ Ranked by priority, highest first:
 - [x] Add `--verbosity=N` with logger
 - [x] Add `bine upgrade` to upgrade outdated binaries
 - [ ] Add `bine env --shell=X` to update PATH
+- [ ] Reconsider `checksum` attr (not portable)
 - [ ] Include checksum in the version stamp
 - [ ] Add `-force` flag to force download
 - [ ] Add `-progress` flag to show download progress bar
