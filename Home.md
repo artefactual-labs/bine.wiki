@@ -19,6 +19,7 @@ Welcome to the bine wiki!
 - [x] Add integration tests with testscript
 - [x] Add test workflow and protect branch
 - [x] Disallow "latest" version
+- [ ] Always ensure version matches
 
 ### SHOULD
 
@@ -26,14 +27,19 @@ Ranked by priority, highest first:
 
 - [x] Add `--verbosity=N` with logger
 - [x] Add `bine upgrade` to upgrade outdated binaries
-- [ ] Add `bine env --shell=X` to update PATH
 - [ ] Reconsider `checksum` attr (not portable)
 - [ ] Include checksum in the version stamp
-- [ ] Add `-force` flag to force download
+
+### COULD
+
+Ranked by priority, highest first:
+
+- [ ] Add config example with renovatebot and `regexManagers`
+- [ ] Add `bine env --shell=X` to update PATH
+- [ ] Add GitHub action to cache binary store
 - [ ] Add `-progress` flag to show download progress bar
-- [ ] Add `bine self update` (see github.com/creativeprojects/go-selfupdate)
 - [ ] Add support for MacOS and Windows
-- [ ] Add integration with task runners
+- [ ] Add `bine self update` (see github.com/creativeprojects/go-selfupdate)
 - [ ] Keep go.mod in sync
 
 ## Feature analysis
@@ -59,10 +65,6 @@ bine env | source
 ```
 
 `--shell=X` is optional, bine should be able to detect the shell.
-
-### Integration with task runners
-
-bine is often invoked from task runners like just, make or dagger. In enduros-sdps, we have some make glue in [`tools.mk`](https://github.com/artefactual-sdps/enduro/blob/main/hack/make/tools.mk). In just, I think that we lack some features like lazy loading, but it should be investigated further like leveraging [dotenv files](https://github.com/casey/just?tab=readme-ov-file#dotenv-settings). The goal is that the developer can invoke tools listed in bine without much effort or a lot of glue code.
 
 ### Update go.mod
 
