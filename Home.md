@@ -34,6 +34,7 @@ Ranked by priority, highest first:
 
 Ranked by priority, highest first:
 
+- [ ] Add `bine upgrade --dry-run`
 - [ ] Add config example with renovatebot and `regexManagers`
 - [ ] Add `bine env --shell=X` to update PATH
 - [ ] Add GitHub action to cache binary store
