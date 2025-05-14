@@ -19,7 +19,7 @@ Welcome to the bine wiki!
 - [x] Add integration tests with testscript
 - [x] Add test workflow and protect branch
 - [x] Disallow "latest" version
-- [ ] Always ensure version matches
+- [x] Always ensure version matches
 
 ### SHOULD
 
@@ -27,8 +27,8 @@ Ranked by priority, highest first:
 
 - [x] Add `--verbosity=N` with logger
 - [x] Add `bine upgrade` to upgrade outdated binaries
-- [ ] Reconsider `checksum` attr (not portable)
-- [ ] Include checksum in the version stamp
+- [x] Reconsider `checksum` attr (not portable)
+- [x] Include checksum in the version stamp
 
 ### COULD
 
