@@ -62,13 +62,11 @@ bine env | source
 
 ### Add support for MacOS and Windows
 
-...
+More users!
 
 ### Add GitHub action to install bine and/or cache binary store
 
-...
-
-
+This sounds like it could be useful.
 
 ### Add a mechanism to report outdated deps periodically
 
@@ -81,7 +79,7 @@ A few options:
 
 Something like `bine self update`.
 
-See github.com/creativeprojects/go-selfupdate, it shares some similarities with bine.
+See https://github.com/creativeprojects/go-selfupdate, it shares some similarities with bine.
 
 ### Add a mechanism to upgrade related deps in go.mod
 
