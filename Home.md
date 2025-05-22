@@ -35,7 +35,7 @@ Ranked by priority, highest first:
 Ranked by priority, highest first:
 
 - [x] Add `bine upgrade --dry-run`
-- [ ] Add a mechanism to update the system path
+- [x] Add a mechanism to update the system path
 - [ ] Add support for MacOS and Windows
 - [ ] Add GitHub action to install bine and/or cache binary store
 - [ ] Add a mechanism to report outdated deps periodically
