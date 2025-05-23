@@ -29,6 +29,7 @@ Ranked by priority, highest first:
 - [x] Add `bine upgrade` to upgrade outdated binaries
 - [x] Reconsider `checksum` attr (not portable)
 - [x] Include checksum in the version stamp
+- [x] Share bine instance in the root config
 
 ### COULD
 
