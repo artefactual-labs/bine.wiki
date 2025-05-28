@@ -69,19 +69,19 @@ More users!
 
 This sounds like it could be useful.
 
-### Add a mechanism to report outdated deps periodically
+### Implement a mechanism to periodically report oudated deps
 
 A few options:
 * An example of a nightly workflow that sends a notification or pushes a pull request,
 * An option in the GitHub action proposed elsewhere,
 * An integration with renovatebot (see `regexManagers`) or similar.
 
-### Add a mechanism to self update bine
+### Add a self-update command
 
 Something like `bine self update`.
 
 See https://github.com/creativeprojects/go-selfupdate, it shares some similarities with bine.
 
-### Add a mechanism to upgrade related deps in go.mod
+### Add a mechanism to upgrade related deps in `go.mod`
 
 In Go projects, it's not uncommon to need both a binary like ent but also its counterpart library in `go.mod`. Other examples: goa, atlas... it is right now up to the user to keep then in sync. The question is whether `bine` can assist the developer in this scenario.
