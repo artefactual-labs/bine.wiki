@@ -30,6 +30,7 @@ Ranked by priority, highest first:
 - [x] Reconsider `checksum` attr (not portable)
 - [x] Include checksum in the version stamp
 - [x] Share bine instance in the root config
+- [x] Add force install (get --force, sync --force, reinstall)
 
 ### COULD
 
@@ -42,6 +43,7 @@ Ranked by priority, highest first:
 - [ ] Implement a mechanism to periodically report oudated deps
 - [ ] Add a self-update command
 - [ ] Add a mechanism to upgrade related deps in `go.mod`
+- [ ] Add internal library of deps for auto-config, e.g jq, etc
 
 ## Feature analysis
 
