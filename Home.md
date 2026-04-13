@@ -44,6 +44,7 @@ Ranked by priority, highest first:
 - [ ] Add a self-update command
 - [ ] Add a mechanism to upgrade related deps in `go.mod`
 - [ ] Add internal library of deps for auto-config, e.g jq, etc
+- [ ] Support the TOML config format
 
 ## Feature analysis
 
