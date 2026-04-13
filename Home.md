@@ -39,12 +39,12 @@ Ranked by priority, highest first:
 - [x] Add `bine upgrade --dry-run`
 - [x] Add a mechanism to update the system path
 - [x] Add support for MacOS and Windows
+- [x] Add internal library of deps for auto-config, e.g jq, etc
+- [x] Support the TOML config format
 - [ ] Add a GitHub action to install bine and/or cache binary store
 - [ ] Implement a mechanism to periodically report oudated deps
 - [ ] Add a self-update command
 - [ ] Add a mechanism to upgrade related deps in `go.mod`
-- [ ] Add internal library of deps for auto-config, e.g jq, etc
-- [ ] Support the TOML config format
 
 ## Feature analysis
 
